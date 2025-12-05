@@ -1,0 +1,131 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Manish Singh",
+      "email": "manish@example.com",
+      "password": "123456"
+    },
+    {
+      "id": "2",
+      "name": "Demo User",
+      "email": "demo@example.com",
+      "password": "1234"
+    },
+    {
+      "id": "8156",
+      "name": "manish",
+      "email": "manish@gmail.com",
+      "password": "123"
+    },
+    {
+      "id": "5b4b",
+      "name": "shivam",
+      "email": "shivam@gmail.com",
+      "password": "123"
+    },
+    {
+      "id": "2f24",
+      "name": "raman",
+      "email": "raman@gmail.com",
+      "password": "123456"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "1",
+      "title": "Aloo Paratha",
+      "description": "Crispy stuffed paratha with butter",
+      "fullDescription": "Aloo paratha is a delicious North Indian flatbread stuffed with spiced mashed potatoes.",
+      "ingredients": [
+        {
+          "name": "Potato",
+          "quantity": "2 medium"
+        },
+        {
+          "name": "Wheat Flour",
+          "quantity": "2 cups"
+        },
+        {
+          "name": "Salt",
+          "quantity": "1 tsp"
+        }
+      ],
+      "instructions": [
+        "Boil potatoes until soft.",
+        "Mash potatoes and mix spices.",
+        "Make dough using wheat flour.",
+        "Stuff potato mixture and roll paratha.",
+        "Cook on tawa with ghee or butter."
+      ],
+      "category": "breakfast",
+      "image": "",
+      "likes": [
+        2
+      ],
+      "createdBy": 1
+    },
+    {
+      "id": "2",
+      "title": "Masala Maggi",
+      "description": "Instant noodles with veggies",
+      "fullDescription": "Masala Maggi is a quick and tasty noodle dish made with vegetables and spices.",
+      "ingredients": [
+        {
+          "name": "Maggi Noodles",
+          "quantity": "1 packet"
+        },
+        {
+          "name": "Onion",
+          "quantity": "1 small chopped"
+        },
+        {
+          "name": "Capsicum",
+          "quantity": "1/2 chopped"
+        }
+      ],
+      "instructions": [
+        "Heat oil and sauté onions.",
+        "Add capsicum and cook for 2 minutes.",
+        "Add water and Maggi masala.",
+        "Add noodles and cook for 2 minutes."
+      ],
+      "category": "snacks",
+      "image": "",
+      "likes": [
+        1,
+        2
+      ],
+      "createdBy": 2
+    },
+    {
+      "id": "3",
+      "title": "Cold Coffee",
+      "description": "Refreshing iced coffee",
+      "fullDescription": "A smooth and creamy cold coffee served chilled with ice cubes.",
+      "ingredients": [
+        {
+          "name": "Milk",
+          "quantity": "1 cup chilled"
+        },
+        {
+          "name": "Instant Coffee",
+          "quantity": "1 tbsp"
+        },
+        {
+          "name": "Sugar",
+          "quantity": "2 tsp"
+        }
+      ],
+      "instructions": [
+        "Add milk, coffee, and sugar into a blender.",
+        "Blend until frothy.",
+        "Serve with ice cubes."
+      ],
+      "category": "drink",
+      "image": "",
+      "likes": [],
+      "createdBy": 1
+    }
+  ]
+}

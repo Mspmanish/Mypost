@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "918843016672",
+    "firebase_url": "https://shivam-f6c2f-default-rtdb.firebaseio.com",
+    "project_id": "shivam-f6c2f",
+    "storage_bucket": "shivam-f6c2f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:918843016672:android:26b6786f7637734aa25785",
+        "android_client_info": {
+          "package_name": "com.myapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "918843016672-5b7fo6i071u5mhs8l1qq75qqrlccq2n3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDADpJSgSASbPFijVCkguiJu_ZzdVgoRzw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "918843016672-5b7fo6i071u5mhs8l1qq75qqrlccq2n3.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
